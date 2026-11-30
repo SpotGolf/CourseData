@@ -9,6 +9,15 @@
     "path": "US/CO/Broomfield/Broadlands-Golf-Course.json.gz"
   },
   {
+    "name": "Omni Interlocken Resort",
+    "coordinate": {
+      "latitude": 39.92159849999999,
+      "longitude": -105.1332532
+    },
+    "holes": 27,
+    "path": "US/CO/Broomfield/Omni-Interlocken-Resort.json.gz"
+  },
+  {
     "name": "SpotGolf Course",
     "coordinate": {
       "latitude": 39.97351,
